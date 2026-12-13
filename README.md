@@ -78,7 +78,7 @@ For a trusted initial administrator, register the account through the citizen po
 | `JWT_SECRET` | Backend | Yes | Random secret of at least 32 characters. |
 | `CLIENT_ORIGIN` | Backend | Production | Comma-separated allowed browser origins. |
 | `GEMINI_API_KEY` | Backend | For AI | Gemini API key; never expose to the browser. |
-| `GEMINI_MODEL` | Backend | No | Model name; defaults to `gemini-2.5-flash`. |
+| `GEMINI_MODEL` | Backend | No | Model name; defaults to `gemini-3.5-flash-lite`. |
 | `VITE_API_URL` | Frontend build | Production as needed | API root including `/api`, e.g. `https://api.example.com/api`; defaults to relative `/api`. |
 | `VITE_DEV_API_TARGET` | Vite dev server | No | Backend origin for local proxy (default `http://localhost:5000`). |
 
