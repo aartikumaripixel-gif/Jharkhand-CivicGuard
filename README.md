@@ -107,9 +107,7 @@ All responses are JSON. Protected endpoints require `Authorization: Bearer <JWT>
 
 Tracking is account-scoped; a complaint ID is not a public bearer credential. Feedback uniqueness is enforced both in application logic and with a unique database index on complaint.
 
-## Screenshots
 
-Screenshots can be added here after capturing the running citizen portal, admin dashboard, and feedback dashboard. No screenshots are checked into this repository currently.
 
 ## Production build and deployment
 
